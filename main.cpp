@@ -114,7 +114,7 @@ void tampilkanMenu() {
          << "12. Statistik tempat paling ramai\n"
          << "13. Proses antrean konfirmasi          [QUEUE][H-3]\n"   // [QUEUE] baru
          << "14. Lihat antrean konfirmasi           [QUEUE]\n"        // [QUEUE] baru
-         << "15. Undo aksi terakhir                 [STACK][H-3]\n"   // [STACK] baru
+         << "15. Undo aksi terakhir                 [STACK][H-3]\n"   
          << " 0. Keluar\n";
 }
 
