@@ -104,9 +104,9 @@ void tampilkanMenu() {
          << " 2. Tambah tempat wisata\n"
          << " 3. Tampilkan katalog\n"
          << " 4. Hapus tempat wisata\n"
-         << " 5. Cari tiket (kode booking)          [BST]\n"
-         << " 6. Daftar wisata terurut              [BST]\n"
-         << " 7. Booking                            [BST][QUEUE]\n"
+         << " 5. Cari tiket (kode booking)          [AVL]\n"
+         << " 6. Daftar wisata terurut              [AVL]\n"
+         << " 7. Booking                            [AVL][QUEUE]\n"
          << " 8. Tambah penumpang                   [STACK][QUEUE][H-3]\n"
          << " 9. Konfirmasi pembayaran              [QUEUE][H-3]\n"
          << "10. Batalkan pemesanan                 [QUEUE]\n"
@@ -323,13 +323,13 @@ int main() {
             menuHapusTempat();
         }
         else if (pilihan == 5) {
-            menuCariTiket();                        // [BST]
+            menuCariTiket();                        // [AVL]
         }
         else if (pilihan == 6) {
-            tampilkanWisataTerurut();               // [BST]
+            tampilkanWisataTerurut();               // [AVL]
         }
         else if (pilihan == 7) {
-            menuBooking();                          // [BST][QUEUE]
+            menuBooking();                          // [AVL][QUEUE]
         }
         else if (pilihan == 8) {
             menuTambahPenumpang();                  // [STACK][QUEUE][H-3]
